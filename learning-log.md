@@ -229,6 +229,13 @@ Format: date — what I studied/built — time spent — what's still unclear
 3. Conditional Access is an if → then rule: if the sign-in signals (user, location, device, app, risk) look a certain way, then allow, require MFA, or block — e.g. sign-in from outside Ireland → require MFA. (First answer was cut off.)
 4. Zero Trust: never trust, always verify.
 
+### 2026-12-02 — Phase 2 starts: AZ-104 Study Cram, identity (Week 7, Mon)
+- Started AZ-104 five days ahead of plan. AZ-900 governance module and practice assessment deferred to AZ-900 exam week.
+1. On-prem AD runs on local company servers for office networks; Entra ID is cloud identity for cloud apps and remote access. They can be joined with Entra Connect (hybrid identity).
+2. Assigned group membership is managed by hand; dynamic membership adds and removes members automatically from rules on attributes.
+3. A guest is an external person invited in with limited access to shared resources (Entra B2B) — used for partners, contractors or clients without creating them a full account.
+4. Only admins (User Administrator / Global Administrator) can create users by default — but ordinary members can invite guests by default.
+
 ## Open questions
 
 - 
