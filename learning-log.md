@@ -242,6 +242,13 @@ Format: date — what I studied/built — time spent — what's still unclear
 - P2 trial now active: 25 licences, expires 2 Jan 2027. Recurring billing was **On** by default (would have become paid on 3 Jan) — switched to "Cancel on expiration". Lesson: always check renewal settings on trials.
 - Licence assignment now happens in the Microsoft 365 admin center, not in Entra.
 
+### 2026-12-03 (cont.) — Entra ID hands-on (Week 7, Tue–Wed)
+- Created alex.test (IT) and sam.test (Sales), an assigned group with both, and a dynamic group (department = IT). Predicted only Alex would join the dynamic group — correct.
+- Invited a guest: User type Guest, Invitation state Pending acceptance, #EXT# in the username. Invite email never arrived.
+- Assigned an Entra ID P2 licence to Alex in the Microsoft 365 admin center.
+- Noticed my own personal account also shows #EXT# — the same reason the P2 trial wouldn't activate from it.
+- Write-up: week-08-entra-identity/README.md
+
 ## Open questions
 
 - 
