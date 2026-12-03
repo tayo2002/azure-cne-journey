@@ -1,4 +1,4 @@
-# Week 8 — Entra ID: users, groups, guests and licences
+# Week 8 — Entra ID: users, groups, guests, licences and SSPR
 
 ## Lab: AZ-104 identity basics, hands-on (Phase 2, Week 7 of my plan)
 
@@ -31,6 +31,17 @@ Assigned Microsoft Entra ID P2 to Alex in the **Microsoft 365 admin center** (En
 
 ![Alex's licence](./screenshots/alex-licence.png)
 
+### Self-service password reset (SSPR)
+- **Password reset → Properties:** SSPR enabled for **Selected → `grp-lab-assigned`**. Prediction: Sam can use it (he's in the group); the guest can't (guests reset in their own home tenant). Admins always have SSPR, with a stricter two-method rule.
+- **Methods:** the Password reset page now only lists Security questions (retiring March 2027). Every other method is set in the **Authentication methods policy**, where Email OTP was already enabled for all users.
+
+![Password reset methods page](./screenshots/sspr-methods-page.png)
+![Authentication methods policy](./screenshots/auth-methods-policy.png)
+
+- **Test:** signed in as Alex, registered an email address, signed out, then reset Alex's password at passwordreset.microsoftonline.com with an emailed code — no admin involved.
+
+![Password reset succeeded](./screenshots/sspr-success.png)
+
 ### Problems I hit and how I fixed them
 1. **The P2 trial sent me to a new-business sign-up.** I was signed in with a personal Microsoft account. Personal accounts are added to a tenant as external accounts (they show `#EXT#` too), so the portal didn't treat me as a tenant admin. Fix: created `admin@<tenant>` with Global Administrator and used that.
 2. **Checkout's Next button stayed grey.** A purchase — even a €0 trial — needs a billing account role and a billing profile first. Fix: gave the admin account a billing role and picked the existing billing profile.
@@ -43,6 +54,7 @@ Assigned Microsoft Entra ID P2 to Alex in the **Microsoft 365 admin center** (En
 - Only admins can create users by default, but ordinary members can invite guests.
 - Licences need a Usage location, and are assigned in the Microsoft 365 admin center.
 - Run the tenant from a work admin account, not a personal one.
+- SSPR can be scoped to a group; MFA and SSPR methods now live in one Authentication methods policy.
 
 ### Cost
 €0 — users, groups and guests are free; Entra ID P2 is a 30-day trial set to cancel on expiry.

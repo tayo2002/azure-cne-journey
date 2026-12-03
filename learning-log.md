@@ -249,6 +249,11 @@ Format: date — what I studied/built — time spent — what's still unclear
 - Noticed my own personal account also shows #EXT# — the same reason the P2 trial wouldn't activate from it.
 - Write-up: week-08-entra-identity/README.md
 
+### 2026-12-03 (cont.) — SSPR (Week 7, Thu)
+- Enabled SSPR for grp-lab-assigned. Predicted Sam can use it and the guest can't — correct.
+- Password reset's method list now only shows Security questions; Email, Authenticator, SMS etc. live in the Authentication methods policy (Email OTP was already on for all users; SMS and Voice off by default).
+- Signed in as Alex, registered an email, then reset Alex's own password at passwordreset.microsoftonline.com. Worked.
+
 ## Open questions
 
 - 
