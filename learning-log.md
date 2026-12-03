@@ -236,6 +236,12 @@ Format: date — what I studied/built — time spent — what's still unclear
 3. A guest is an external person invited in with limited access to shared resources (Entra B2B) — used for partners, contractors or clients without creating them a full account.
 4. Only admins (User Administrator / Global Administrator) can create users by default — but ordinary members can invite guests by default.
 
+### 2026-12-03 — Set up Entra ID P2 trial (Week 7 prep)
+- Signing in with a personal Microsoft account sent me to Microsoft's new-business sign-up instead of activating in my tenant. Fix: created a tenant admin user (admin@…onmicrosoft.com) with Global Administrator and used that.
+- The trial checkout needed a billing account role and a billing profile before "Next" worked.
+- P2 trial now active: 25 licences, expires 2 Jan 2027. Recurring billing was **On** by default (would have become paid on 3 Jan) — switched to "Cancel on expiration". Lesson: always check renewal settings on trials.
+- Licence assignment now happens in the Microsoft 365 admin center, not in Entra.
+
 ## Open questions
 
 - 
