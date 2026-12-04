@@ -254,6 +254,11 @@ Format: date — what I studied/built — time spent — what's still unclear
 - Password reset's method list now only shows Security questions; Email, Authenticator, SMS etc. live in the Authentication methods policy (Email OTP was already on for all users; SMS and Voice off by default).
 - Signed in as Alex, registered an email, then reset Alex's own password at passwordreset.microsoftonline.com. Worked.
 
+### 2026-12-04 — Review + subnetting drills (Week 7, Fri)
+- 10/10 subnetting drills including /16–/23, worked out on paper: six 3rd-octet questions (/16, /17, /19 ×3, /22) all correct — the type I got wrong in November.
+- Identity review: #EXT# = any external account (guests *and* personal Microsoft accounts). SSPR on one selected group: users outside the group and guests can't use it; group members can; admins always can.
+- Skipping Microsoft's Lab 01 (already covered in my own Entra lab). Next: Week 8, RBAC and subscriptions.
+
 ## Open questions
 
 - 
