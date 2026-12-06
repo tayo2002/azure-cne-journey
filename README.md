@@ -27,6 +27,10 @@ IT Engineer → Cloud Network Engineer, documented as I go.
 | [07](./week-07-nsg-rules/README.md) | NSG rules | Ubuntu + nginx VM with SSH-from-my-IP and HTTP-from-anywhere rules, verified 3 ways | NSG priority, stateful filtering, SSH keys, Network Watcher IP flow verify |
 | [08](./week-08-entra-identity/README.md) | Entra ID identity | Users, assigned + dynamic groups, a B2B guest, an Entra ID P2 licence | Dynamic membership rules, guest users (#EXT#), licensing, tenant admin accounts |
 
+## Exam notes
+
+- [AZ-900 notes](./az-900/README.md): shared responsibility model and other summaries.
+
 ## Daily learning log
 
 [learning-log.md](./learning-log.md): what I study each day, in my own words.

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="414" viewBox="0 0 850 414" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="850" height="414" fill="#ffffff"/>
+<text x="10" y="26" font-size="18" font-weight="700" fill="#15202e">Shared responsibility model</text>
+<text x="305.0" y="46" font-size="14" font-weight="700" text-anchor="middle" fill="#15202e">On-premises</text>
+<text x="455.0" y="46" font-size="14" font-weight="700" text-anchor="middle" fill="#15202e">IaaS</text>
+<text x="605.0" y="46" font-size="14" font-weight="700" text-anchor="middle" fill="#15202e">PaaS</text>
+<text x="755.0" y="46" font-size="14" font-weight="700" text-anchor="middle" fill="#15202e">SaaS</text>
+<text x="10" y="85.0" font-size="14" fill="#15202e">Physical datacenter</text>
+<rect x="233" y="59" width="144" height="42" rx="6" fill="#e7f1fb"/>
+<text x="305.0" y="85.0" font-size="14" font-weight="600" text-anchor="middle" fill="#174a7c">You</text>
+<rect x="383" y="59" width="144" height="42" rx="6" fill="#e5f4e4"/>
+<text x="455.0" y="85.0" font-size="14" font-weight="600" text-anchor="middle" fill="#1f5c2b">Microsoft</text>
+<rect x="533" y="59" width="144" height="42" rx="6" fill="#e5f4e4"/>
+<text x="605.0" y="85.0" font-size="14" font-weight="600" text-anchor="middle" fill="#1f5c2b">Microsoft</text>
+<rect x="683" y="59" width="144" height="42" rx="6" fill="#e5f4e4"/>
+<text x="755.0" y="85.0" font-size="14" font-weight="600" text-anchor="middle" fill="#1f5c2b">Microsoft</text>
+<text x="10" y="133.0" font-size="14" fill="#15202e">Physical network &amp; hosts</text>
+<rect x="233" y="107" width="144" height="42" rx="6" fill="#e7f1fb"/>
+<text x="305.0" y="133.0" font-size="14" font-weight="600" text-anchor="middle" fill="#174a7c">You</text>
+<rect x="383" y="107" width="144" height="42" rx="6" fill="#e5f4e4"/>
+<text x="455.0" y="133.0" font-size="14" font-weight="600" text-anchor="middle" fill="#1f5c2b">Microsoft</text>
+<rect x="533" y="107" width="144" height="42" rx="6" fill="#e5f4e4"/>
+<text x="605.0" y="133.0" font-size="14" font-weight="600" text-anchor="middle" fill="#1f5c2b">Microsoft</text>
+<rect x="683" y="107" width="144" height="42" rx="6" fill="#e5f4e4"/>
+<text x="755.0" y="133.0" font-size="14" font-weight="600" text-anchor="middle" fill="#1f5c2b">Microsoft</text>
+<text x="10" y="181.0" font-size="14" fill="#15202e">Operating system</text>
+<rect x="233" y="155" width="144" height="42" rx="6" fill="#e7f1fb"/>
+<text x="305.0" y="181.0" font-size="14" font-weight="600" text-anchor="middle" fill="#174a7c">You</text>
+<rect x="383" y="155" width="144" height="42" rx="6" fill="#e7f1fb"/>
+<text x="455.0" y="181.0" font-size="14" font-weight="600" text-anchor="middle" fill="#174a7c">You</text>
+<rect x="533" y="155" width="144" height="42" rx="6" fill="#e5f4e4"/>
+<text x="605.0" y="181.0" font-size="14" font-weight="600" text-anchor="middle" fill="#1f5c2b">Microsoft</text>
+<rect x="683" y="155" width="144" height="42" rx="6" fill="#e5f4e4"/>
+<text x="755.0" y="181.0" font-size="14" font-weight="600" text-anchor="middle" fill="#1f5c2b">Microsoft</text>
+<text x="10" y="229.0" font-size="14" fill="#15202e">Applications</text>
+<rect x="233" y="203" width="144" height="42" rx="6" fill="#e7f1fb"/>
+<text x="305.0" y="229.0" font-size="14" font-weight="600" text-anchor="middle" fill="#174a7c">You</text>
+<rect x="383" y="203" width="144" height="42" rx="6" fill="#e7f1fb"/>
+<text x="455.0" y="229.0" font-size="14" font-weight="600" text-anchor="middle" fill="#174a7c">You</text>
+<rect x="533" y="203" width="144" height="42" rx="6" fill="#f9eeda"/>
+<text x="605.0" y="229.0" font-size="14" font-weight="600" text-anchor="middle" fill="#7a5300">Shared</text>
+<rect x="683" y="203" width="144" height="42" rx="6" fill="#e5f4e4"/>
+<text x="755.0" y="229.0" font-size="14" font-weight="600" text-anchor="middle" fill="#1f5c2b">Microsoft</text>
+<text x="10" y="277.0" font-size="14" fill="#15202e">Accounts &amp; identities</text>
+<rect x="233" y="251" width="144" height="42" rx="6" fill="#e7f1fb"/>
+<text x="305.0" y="277.0" font-size="14" font-weight="600" text-anchor="middle" fill="#174a7c">You</text>
+<rect x="383" y="251" width="144" height="42" rx="6" fill="#e7f1fb"/>
+<text x="455.0" y="277.0" font-size="14" font-weight="600" text-anchor="middle" fill="#174a7c">You</text>
+<rect x="533" y="251" width="144" height="42" rx="6" fill="#e7f1fb"/>
+<text x="605.0" y="277.0" font-size="14" font-weight="600" text-anchor="middle" fill="#174a7c">You</text>
+<rect x="683" y="251" width="144" height="42" rx="6" fill="#e7f1fb"/>
+<text x="755.0" y="277.0" font-size="14" font-weight="600" text-anchor="middle" fill="#174a7c">You</text>
+<text x="10" y="325.0" font-size="14" fill="#15202e">Data</text>
+<rect x="233" y="299" width="144" height="42" rx="6" fill="#e7f1fb"/>
+<text x="305.0" y="325.0" font-size="14" font-weight="600" text-anchor="middle" fill="#174a7c">You</text>
+<rect x="383" y="299" width="144" height="42" rx="6" fill="#e7f1fb"/>
+<text x="455.0" y="325.0" font-size="14" font-weight="600" text-anchor="middle" fill="#174a7c">You</text>
+<rect x="533" y="299" width="144" height="42" rx="6" fill="#e7f1fb"/>
+<text x="605.0" y="325.0" font-size="14" font-weight="600" text-anchor="middle" fill="#174a7c">You</text>
+<rect x="683" y="299" width="144" height="42" rx="6" fill="#e7f1fb"/>
+<text x="755.0" y="325.0" font-size="14" font-weight="600" text-anchor="middle" fill="#174a7c">You</text>
+<rect x="10" y="361" width="16" height="16" rx="3" fill="#e7f1fb"/>
+<text x="34" y="374" font-size="13" fill="#15202e">You</text>
+<rect x="160" y="361" width="16" height="16" rx="3" fill="#e5f4e4"/>
+<text x="184" y="374" font-size="13" fill="#15202e">Microsoft</text>
+<rect x="310" y="361" width="16" height="16" rx="3" fill="#f9eeda"/>
+<text x="334" y="374" font-size="13" fill="#15202e">Shared</text>
+<text x="10" y="398" font-size="12" fill="#5b6879">Moving left to right, Microsoft takes on more. You always own your data and your accounts/identities.</text>
+</svg>
