@@ -259,6 +259,14 @@ Format: date — what I studied/built — time spent — what's still unclear
 - Identity review: #EXT# = any external account (guests *and* personal Microsoft accounts). SSPR on one selected group: users outside the group and guests can't use it; group members can; admins always can.
 - Skipping Microsoft's Lab 01 (already covered in my own Entra lab). Next: Week 8, RBAC and subscriptions.
 
+### 2026-12-06 — AZ-900 practice assessment (baseline)
+- Shared responsibility table filled in from memory: 24/24 correct (diagram in az-900/).
+- Practice assessment baseline: **50%**, done in 16 minutes (~19 s/question — too fast).
+- Rough split: cloud concepts ~8/14, architecture & services ~11/19, management & governance ~6/17 (module not studied yet).
+- Missed things I already knew when rushing: customer manages OS in IaaS; subscription = separate invoices; approved client apps = Conditional Access.
+- Main gaps: ARM / ARM templates, Azure Monitor, tags, Service Health, resource locks, Cloud Shell, Azure Arc; agility, geo-distribution, defence in depth, SLA ↔ high availability, AKS, SMB/NFS.
+- Plan: do the governance module, drill the missed-question cards, retake slowly in AZ-900 exam week (target 80%+ twice).
+
 ## Open questions
 
 - 
