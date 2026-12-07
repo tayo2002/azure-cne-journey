@@ -275,6 +275,11 @@ Format: date — what I studied/built — time spent — what's still unclear
 5. Azure Arc extends Azure management, governance and security to resources outside Azure.
 - 5/5 — skipped rereading the module.
 
+### 2026-12-07 (cont.) — AZ-900 practice assessment #2
+- **54%** in 11 minutes (~13 s/question) — faster than the 50% attempt, not slower.
+- Missed things I'd answered correctly in writing the same day: four "SaaS" answers in a row (most control, OS, dev platform, VNets), ARM → Azure Sphere, availability zones vs region pairs. Repeated two of yesterday's exact wrong answers (subscriptions, Azure Monitor).
+- Conclusion: the gap is reading speed, not knowledge. Pausing practice tests until AZ-900 exam week; next time say the answer and why before clicking.
+
 ## Open questions
 
 - 
