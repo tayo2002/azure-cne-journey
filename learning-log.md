@@ -267,6 +267,14 @@ Format: date — what I studied/built — time spent — what's still unclear
 - Main gaps: ARM / ARM templates, Azure Monitor, tags, Service Health, resource locks, Cloud Shell, Azure Arc; agility, geo-distribution, defence in depth, SLA ↔ high availability, AKS, SMB/NFS.
 - Plan: do the governance module, drill the missed-question cards, retake slowly in AZ-900 exam week (target 80%+ twice).
 
+### 2026-12-07 — AZ-900 management and governance (recall check)
+1. Pricing calculator estimates the cost of specific services I plan to use; the TCO calculator compares running my on-premises setup (incl. power, cooling, space, labour) against moving to the cloud.
+2. Azure Policy controls what configurations resources may have, whoever deploys them; a resource lock blocks deletion or changes for everyone; RBAC controls who can do what, on which resources.
+3. ARM is Azure's deployment and management layer that every create/update/delete goes through; an ARM template is a declarative JSON file describing what to deploy (infrastructure as code).
+4. Azure Monitor collects metrics/logs and alerts on what's happening in my environment; Service Health shows Azure outages, maintenance and advisories affecting my subscriptions and regions; Advisor gives best-practice recommendations (cost, security, reliability, performance, operational excellence).
+5. Azure Arc extends Azure management, governance and security to resources outside Azure.
+- 5/5 — skipped rereading the module.
+
 ## Open questions
 
 - 
