@@ -280,6 +280,13 @@ Format: date — what I studied/built — time spent — what's still unclear
 - Missed things I'd answered correctly in writing the same day: four "SaaS" answers in a row (most control, OS, dev platform, VNets), ARM → Azure Sphere, availability zones vs region pairs. Repeated two of yesterday's exact wrong answers (subscriptions, Azure Monitor).
 - Conclusion: the gap is reading speed, not knowledge. Pausing practice tests until AZ-900 exam week; next time say the answer and why before clicking.
 
+### 2026-12-07 (cont.) — RBAC lab (Week 8)
+- Gave Sam Reader on rg-week8-rbac. Predicted he couldn't create a storage account — correct (AuthorizationFailed on deployments/validate).
+- Sam first saw nothing at all: the assignment was PIM "Eligible", not Active, because Entra ID P2 is on. Re-created it as Active.
+- Switched Sam to Contributor (delete + re-add; it's under Privileged administrator roles). Predicted he could create resources but not grant access — both correct ("Add role assignment" disabled).
+- Owner = Contributor + User Access Administrator. Resource group deleted.
+- Write-up: week-09-rbac/README.md
+
 ## Open questions
 
 - 

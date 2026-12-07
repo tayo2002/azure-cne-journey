@@ -26,6 +26,7 @@ IT Engineer → Cloud Network Engineer, documented as I go.
 | [06](./week-06-private-dns/README.md) | Private DNS | 2 VMs in 2 subnets, Private DNS zone with auto-registration, ping by name | Private DNS, A records, Run command, region capacity, Azure CLI |
 | [07](./week-07-nsg-rules/README.md) | NSG rules | Ubuntu + nginx VM with SSH-from-my-IP and HTTP-from-anywhere rules, verified 3 ways | NSG priority, stateful filtering, SSH keys, Network Watcher IP flow verify |
 | [08](./week-08-entra-identity/README.md) | Entra ID identity | Users, assigned + dynamic groups, a B2B guest, an Entra ID P2 licence | Dynamic membership rules, guest users (#EXT#), licensing, tenant admin accounts |
+| [09](./week-09-rbac/README.md) | RBAC | Reader then Contributor for a test user on a resource group, tested by signing in as that user | Built-in roles, scope, AuthorizationFailed errors, PIM eligible vs active |
 
 ## Exam notes
 
