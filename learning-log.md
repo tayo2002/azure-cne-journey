@@ -286,6 +286,7 @@ Format: date — what I studied/built — time spent — what's still unclear
 - Switched Sam to Contributor (delete + re-add; it's under Privileged administrator roles). Predicted he could create resources but not grant access — both correct ("Add role assignment" disabled).
 - Owner = Contributor + User Access Administrator. Resource group deleted.
 - Write-up: week-09-rbac/README.md
+- Recall: Owner manages resources and access; Contributor manages resources but can't assign roles; Reader views only. Owner (and User Access Administrator) can give access. Global Administrator is an Entra role with no Azure access by default — but it can switch on "Access management for Azure resources" to get User Access Administrator at root scope (the "elevated access" banner).
 
 ## Open questions
 
