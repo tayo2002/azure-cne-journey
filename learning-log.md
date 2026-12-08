@@ -288,6 +288,15 @@ Format: date — what I studied/built — time spent — what's still unclear
 - Write-up: week-09-rbac/README.md
 - Recall: Owner manages resources and access; Contributor manages resources but can't assign roles; Reader views only. Owner (and User Access Administrator) can give access. Global Administrator is an Entra role with no Azure access by default — but it can switch on "Access management for Azure resources" to get User Access Administrator at root scope (the "elevated access" banner).
 
+### 2026-12-08 — Entra roles vs Azure roles + management groups (Week 8)
+- Cleanup: switched off Global Admin elevated access (UAA at root gone) and deleted the leftover Resource Mover managed identity's UAA + Contributor on the subscription.
+- Alex with Entra **User Administrator**: predicted he could create users but see no Azure resources — both correct ("Don't have a subscription?").
+- Created `mg-lab`, moved PAYG-Learning under it, gave Sam Reader on `mg-lab` only. First predicted no, then switched to yes without a reason — yes was right: Sam saw the subscription and all RGs, scope "Management group (Inherited)".
+- Hit "does not have authorization" adding the role right after creating `mg-lab` despite being Owner — stale token; sign out/in fixed it.
+- Recall (2/3): Entra roles ≠ Azure RBAC ✅; I said Sam was "in" the management group — wrong: subscriptions sit under MGs, Sam's role was assigned at MG **scope** and inherited down ⚠️; 40 subscriptions → assign at the MG ✅ (missed the why: one assignment, inherits, new subs covered; assign to a group).
+- Lesson: don't flip a prediction without a reason.
+- Write-up: week-10-entra-vs-azure-roles-mg/README.md
+
 ## Open questions
 
 - 
