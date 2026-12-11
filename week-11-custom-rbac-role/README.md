@@ -40,5 +40,22 @@ Permission format: `{Provider}/{resourceType}/{read | write | delete | action}`.
 - To use a role across many subscriptions, add the **management group** to `assignableScopes` (`/providers/Microsoft.Management/managementGroups/<id>`).
 - A custom role can't be deleted while it's still assigned.
 
+## Part 2 — Who changed access? (Activity log)
+Lab 02a's last task. **PAYG-Learning → Activity log**, last week. Read bottom-up, the whole week's RBAC work is there:
+
+![Activity log](activity-log.png)
+
+- **Today:** create custom role definition → create role assignment → Sam's *List Classify Problems* (the support form — no ticket created, because I didn't submit) → delete role assignment → delete custom role definition.
+- **Dec 8:** two *Delete role assignment* — the leftover managed identity cleanup.
+- **Dec 7:** Sam's *Validate Deployment* failed twice (Reader), then succeeded (Contributor).
+
+**Prediction:** Sam's Reader on `mg-lab` (Dec 8) would **not** appear in the subscription's log, because it was created at the management group scope. ✅ No create event for it.
+
+Opening *Create role assignment* → **JSON**:
+- `caller` = who did it (my account), plus the sign-in claims (auth method, IP address).
+- `requestbody` holds **IDs, not names**: `PrincipalId` (Sam's object ID), `RoleDefinitionId` (the custom role), `Scope`. To find who an ID is, search it in Entra → Users.
+
+**Takeaways:** activity log = control-plane "who did what, when", kept **90 days**, at the scope where it happened. Export to a Log Analytics workspace to keep it longer or query across scopes. Deleting `mg-lab` also removed the easy way to see its log.
+
 ## Cleanup
 Removed Sam's assignment, deleted the Help Desk Support role.

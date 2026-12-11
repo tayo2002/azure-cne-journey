@@ -303,6 +303,7 @@ Format: date — what I studied/built — time spent — what's still unclear
 - Predictions as Sam: support request yes ✅ (`supportTickets/write`); create RG no ✅ (no `resourceGroups/write`, deny by default); "Contributor + this role still blocks register" yes ❌ — NotActions isn't a deny, roles add up.
 - Gave answers without reasons until pushed — again.
 - Recall (~2/3): NotActions not a deny ⚠️ (missed the why: another role can grant it); AssignableScopes = where it can be assigned ✅ but skipped "add the MG scope" ⚠️; restart-not-delete → custom role with `virtualMachines/restart/action` ✅ (missed provider + why: VM Contributor includes delete).
+- Activity log (Lab 02a's last task): found the whole week's RBAC changes. Predicted with a reason that the mg-lab Reader assignment wouldn't be in the subscription's log (management group scope) ✅. JSON: `caller` = who; `requestbody` has IDs (PrincipalId, RoleDefinitionId), not names. Logs kept 90 days unless exported. Lab 02a done.
 - Write-up: week-11-custom-rbac-role/README.md
 
 ## Open questions
