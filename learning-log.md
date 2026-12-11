@@ -297,6 +297,14 @@ Format: date — what I studied/built — time spent — what's still unclear
 - Lesson: don't flip a prediction without a reason.
 - Write-up: week-10-entra-vs-azure-roles-mg/README.md
 
+### 2026-12-11 — Custom RBAC role (Week 8, Fri)
+- (Wed–Thu Week 8 tasks were covered in the Dec 8 lab; Wed spent catching up on Anki.)
+- Built "Help Desk Support": cloned Reader + `Microsoft.Support/*`, excluded `register/action`, assignable at the subscription. Covers Lab 02a's custom role task.
+- Predictions as Sam: support request yes ✅ (`supportTickets/write`); create RG no ✅ (no `resourceGroups/write`, deny by default); "Contributor + this role still blocks register" yes ❌ — NotActions isn't a deny, roles add up.
+- Gave answers without reasons until pushed — again.
+- Recall (~2/3): NotActions not a deny ⚠️ (missed the why: another role can grant it); AssignableScopes = where it can be assigned ✅ but skipped "add the MG scope" ⚠️; restart-not-delete → custom role with `virtualMachines/restart/action` ✅ (missed provider + why: VM Contributor includes delete).
+- Write-up: week-11-custom-rbac-role/README.md
+
 ## Open questions
 
 - 
