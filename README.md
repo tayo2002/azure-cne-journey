@@ -29,6 +29,7 @@ IT Engineer → Cloud Network Engineer, documented as I go.
 | [09](./week-09-rbac/README.md) | RBAC | Reader then Contributor for a test user on a resource group, tested by signing in as that user | Built-in roles, scope, AuthorizationFailed errors, PIM eligible vs active |
 | [10](./week-10-entra-vs-azure-roles-mg/README.md) | Entra roles vs Azure roles + management groups | User Administrator test user; management group with an inherited Reader assignment | Entra vs Azure RBAC, elevated access, management group inheritance, IAM hygiene |
 | [11](./week-11-custom-rbac-role/README.md) | Custom RBAC role | "Help Desk Support" role: Reader + support tickets, one permission excluded, tested as a user | Actions vs NotActions, assignable scopes, deny by default, least privilege |
+| [12](./week-12-azure-policy/README.md) | Azure Policy | Built-in Allowed locations assigned to one resource group, tested inside and outside its scope | Definitions vs initiatives vs assignments, Deny effect, policy scope, RequestDisallowedByPolicy vs ByAzure |
 
 ## Exam notes
 

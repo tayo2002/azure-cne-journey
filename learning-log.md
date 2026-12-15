@@ -306,6 +306,12 @@ Format: date — what I studied/built — time spent — what's still unclear
 - Activity log (Lab 02a's last task): found the whole week's RBAC changes. Predicted with a reason that the mg-lab Reader assignment wouldn't be in the subscription's log (management group scope) ✅. JSON: `caller` = who; `requestbody` has IDs (PrincipalId, RoleDefinitionId), not names. Logs kept 90 days unless exported. Lab 02a done.
 - Write-up: week-11-custom-rbac-role/README.md
 
+### 2026-12-14 — Azure Policy: Allowed locations (Week 9, Mon)
+- Assigned built-in Allowed locations (UK South only) to rg-week9-policy. All three predictions right **with reasons**: blocked inside the RG, allowed in NetworkWatcherRG, Owner can't bypass (but can edit/delete the assignment or add an exemption).
+- Trap: West Europe failed with `RequestDisallowedByAzure` (region not accepting new customers) — Microsoft's restriction, not my policy. Retested in North Europe: 'deny' Policy action showed Allowed locations, effect Deny, scope rg-week9-policy, no exemptions.
+- Recall (2.5/3, Dec 15): definition/initiative/assignment ✅; Audit to report without breaking ✅; ByPolicy vs ByAzure ⚠️ — ByPolicy isn't only custom rules (built-ins assigned by your org); ByAzure = platform restriction, fix by region/size or support request.
+- Write-up: week-12-azure-policy/README.md
+
 ## Open questions
 
 - 
