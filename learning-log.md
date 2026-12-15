@@ -312,6 +312,11 @@ Format: date — what I studied/built — time spent — what's still unclear
 - Recall (2.5/3, Dec 15): definition/initiative/assignment ✅; Audit to report without breaking ✅; ByPolicy vs ByAzure ⚠️ — ByPolicy isn't only custom rules (built-ins assigned by your org); ByAzure = platform restriction, fix by region/size or support request.
 - Write-up: week-12-azure-policy/README.md
 
+### 2026-12-15 — Resource locks (Week 9, Tue)
+- Lock on rg-week9-locks, tested on vnet-lock. 5/5 predictions right, all with reasons: Delete lock → subnet added ✅, VNet delete blocked ✅; ReadOnly → subnet blocked ✅, tag blocked (ScopeLocked) ✅, RG delete blocked ✅.
+- Recall 3/3 (first clean sweep): Delete lock for production; ReadOnly blocks listKeys because it's a POST; Owner removes the lock first (locks sit on top of RBAC, Owner can delete locks).
+- Write-up: week-13-resource-locks/README.md
+
 ## Open questions
 
 - 
