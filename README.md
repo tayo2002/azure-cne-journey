@@ -32,6 +32,7 @@ IT Engineer → Cloud Network Engineer, documented as I go.
 | [12](./week-12-azure-policy/README.md) | Azure Policy | Built-in Allowed locations assigned to one resource group, tested inside and outside its scope | Definitions vs initiatives vs assignments, Deny effect, policy scope, RequestDisallowedByPolicy vs ByAzure |
 | [13](./week-13-resource-locks/README.md) | Resource locks | Delete then ReadOnly lock on a resource group, tested against a VNet inside it | Lock types, inheritance, ScopeLocked, control vs data plane, locks vs RBAC |
 | [14](./week-14-move-resources/README.md) | Moving resources | VNet moved between resource groups, checked ID, tags, region and a test user's access | Resource IDs, tags vs containers, region vs RG moves, RBAC scope after a move |
+| [15](./week-15-budgets-advisor/README.md) | Budgets and Advisor | €5 monthly budget with actual + forecasted alerts; Advisor review | Budgets vs spending limits, forecasted alerts, action groups, Advisor categories, default outbound retirement |
 
 ## Exam notes
 

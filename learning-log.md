@@ -323,6 +323,13 @@ Format: date — what I studied/built — time spent — what's still unclear
 - Recall 1.5/3: VM without disk/NIC fails ✅ (dependencies move together); region change needs Resource Mover, not an RG move ✅ (didn't say what to use); "what to check before a move" — didn't know ❌ → IAM, resource ID references, dependencies, move support.
 - Write-up: week-14-move-resources/README.md
 
+### 2026-12-17 — Budgets, cost alerts, Advisor (Week 9, Thu)
+- Created budget-learning: €5/month, Actual 50% / 100%, Forecasted 100%, email. Kept as a permanent safety net.
+- Predictions: budget doesn't stop resources ✅; forecasted fires first ✅ (guessed — reason: day-2 actual ≈ 0.70 vs month forecast ≈ 20); Advisor Cost empty ✅, Security has items ❌ (empty — nothing deployed).
+- Surprise: Reliability "Use NAT gateway for outbound connectivity" — default outbound access retired, subnets private by default. VNet already deleted: Advisor lags 48–72 h.
+- Recall 3/3: forecasted for early warning; action group → automation to stop VMs; Advisor isn't real-time.
+- Write-up: week-15-budgets-advisor/README.md
+
 ## Open questions
 
 - 
