@@ -330,6 +330,13 @@ Format: date — what I studied/built — time spent — what's still unclear
 - Recall 3/3: forecasted for early warning; action group → automation to stop VMs; Advisor isn't real-time.
 - Write-up: week-15-budgets-advisor/README.md
 
+### 2026-12-18 — Identity & governance review (Week 9, Fri)
+- 10 scenario questions across Labs 08–15, no portal: 8/10 first pass.
+- Missed: Q2 (Sam sees nothing) — first said portal/directory view; real cause from my own lab: PIM assignment Eligible, not Active. Also RBAC changes aren't instant (stale token, Dec 8).
+- Q10: auto-shutdown is schedule-based, not spend-based. Correct answer: forecasted budget alert for early warning + action group → automation (runbook) to stop VMs.
+- Q9 (what to check before a move) now right: move support + dependencies (also IAM and resource ID references).
+- Week 9 done. Lab 02b covered by Lab 12. Christmas break Dec 21 – Jan 3: Anki only.
+
 ## Open questions
 
 - 
